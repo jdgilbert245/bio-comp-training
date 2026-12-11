@@ -1,5 +1,7 @@
 # Mole-rat activity: worked example project
 
+[![DOI](https://sandbox.zenodo.org/badge/github/1462829270.svg)](https://handle.test.datacite.org/10.5072/zenodo.659527)
+
 A small, complete example of the project layout and working practices taught in
 the UCL Biosciences computational training course. It takes a synthetic naked
 mole-rat activity dataset from raw file to summary figure, and ends with the
