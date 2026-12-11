@@ -14,9 +14,9 @@ science.
 |---|---|
 | Lead | James Gilbert, james.d.gilbert@ucl.ac.uk |
 | PI | n/a — teaching example |
-| Group | UCL Biosciences / ARC computational training |
+| Group | UCL Biosciences computational training |
 | Started | 2026-11 |
-| Status | active |
+| Status | archived |
 
 ## Where the data lives
 
@@ -66,7 +66,7 @@ docs/            protocols, notes, decisions
 env/             record of the software environment
 ```
 
-Notebooks sit in the repository root, as in the Week 3 exercise.
+Notebooks sit in the repository root so relative paths work (`./data`) in the Week 3 exercise.
 
 ## Notes
 
