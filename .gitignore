@@ -1,0 +1,21 @@
+# software environments - recreated from env/requirements.txt, never tracked
+carpentries/
+carpentries_old/
+venv/
+.venv/
+*venv/
+
+# python and jupyter working files
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# operating system clutter
+.DS_Store
+Thumbs.db
+
+# generated data and results.
+# the two synthetic activity files under data/raw/ and results/activity.png are
+# tracked deliberately so the example runs out of the box - see docs/decisions.md
+data/processed/*
+!data/processed/README.md

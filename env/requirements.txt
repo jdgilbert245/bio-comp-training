@@ -1,10 +1,5 @@
+# what this project needs, not the course-wide setup list
 ipykernel
-jupyter
 jupyterlab
 matplotlib
 numpy
-pandas
-plotnine
-plotly
-seaborn
-scikit-learn
